@@ -83,7 +83,7 @@ The tests cover the loopback security enforcement, audio processing, voice profi
 
 ## Privacy
 
-See the [PRIVACY.md](PRIVACY.md) in the main MaskedMimic repository for the full privacy policy. In short:
+See the [PRIVACY.md](https://github.com/Toastbrot1098/MaskedMimic/blob/main/PRIVACY.md) in the main MaskedMimic repository for the full privacy policy. In short:
 
 - Voice clips go player → host only, over the game's own connection.
 - The AI server is loopback-only, enforced in code.
