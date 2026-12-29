@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environments
+venv/
+venv-*/
+.venv/
+
+# ML models and voice data (never commit audio or models)
+models/
+voices/
+samples/
+*.wav
+*.onnx
+*.pt
+*.gguf
+
+# Local config and logs
+server_config.json
+*.log
+
+# IDE
+.vscode/
+.idea/
