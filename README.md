@@ -4,7 +4,7 @@ Lokaler Server für die [MaskedMimic](https://github.com/Toastbrot1098/MaskedMim
 
 ## Was dies ist
 
-Der AI-Server ist die zweite Hälfte der MaskedMimic-Mod. Die C#-Mod (im Haupt-Repo) fängt Sprach-Clips der Spieler ab und sendet sie an den Host. Der Host schickt sie an diesen lokalen Server, der daraus eine geklonte Stimme erzeugt. Der Server startet und stoppt mit dem Spiel.
+Der AI-Server ist die zweite Hälfte der MaskedMimic-Mod. Die C#-Mod (im Haupt-Repo) fängt Sprach-Clips der Spieler ab und sendet sie an den Host. Der Host schickt sie an diesen lokalen Server, der daraus eine geklonte Stimme erzeugt. Nur der Host braucht ihn: erst den Server starten (`run_server.bat`), dann das Spiel. Die Mod sucht ihn nur auf demselben Rechner.
 
 **Wichtig:** Dieser Server wird von der Mod **nur über Loopback-Adressen** (`127.0.0.1`, `localhost`, `::1`) erreicht. Die Mod (`AiClient.cs`) und der Server (`main.py`) prüfen das beide Seiten im Code. Audio verlässt diesen Computer nicht — es gibt keine Telemetrie, keine Uploads an Dritte, keine Internet-Verbindungen außer dem einmaligen Model-Download von Hugging Face.
 
